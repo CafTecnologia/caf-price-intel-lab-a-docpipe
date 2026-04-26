@@ -1,0 +1,1 @@
+"""Future Odoo bridge helpers."""

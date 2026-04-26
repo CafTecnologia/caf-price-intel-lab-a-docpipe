@@ -1,0 +1,673 @@
+{
+  "dataset_id": "easy_family_v1",
+  "source_file": "resultado esperado.xlsx",
+  "business_fields": [
+    "numero_item",
+    "descripcion",
+    "unidad",
+    "cantidad",
+    "valor_total"
+  ],
+  "expected_entities": [
+    {
+      "numero_item": 1,
+      "descripcion": "Embudos de separación de 125 ml con llave y tapa",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 204828.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 2,
+      "descripcion": "Morteros en porcelana con pistilo pequeños de 10 cm",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 151725,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 3,
+      "descripcion": "Pipetiador plástico para pieta graduada autoclavables con rueda manual y válvula de vaciado, capcidad 25 ml",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 31862.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 4,
+      "descripcion": "Porta objetos caja x 50",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 18207,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 5,
+      "descripcion": "Cubreobjetos caja x 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 10620.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 6,
+      "descripcion": "Guantes de Nitrilo talla XL caja x 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 30345,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 7,
+      "descripcion": "Guantes de Nitrilo talla L caja x 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 30345,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 8,
+      "descripcion": "Guantes de Nitrilo talla M caja x 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 30345,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 9,
+      "descripcion": "Guantes de Nitrilo talla S caja x 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 30345,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 10,
+      "descripcion": "Papel fltro caja por 100 circulos - gramaje 65g/m2 - diametro 90 mm",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 68276.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 11,
+      "descripcion": "Caja de colorantes alimenticio conjunto de 15 colores en goteros.",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 144138.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 12,
+      "descripcion": "VIAL DE VIDRIO CLARO DE 20ml : 22x75mm, ROSCA DE 10mm CON TAPA ROSCA NEGRA Y SELLO DE SILICON PAQUETE X 100 (cantidad a comprar 1)",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 1244145,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 13,
+      "descripcion": "VIAL DE VIDRIO CLARO DE 10ml, CON ROSCA Y CON TAPA ROSCA NEGRA Y SELLO DE SILICON PAQUETE X 100",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 1289662.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 14,
+      "descripcion": "Caja de petri plásticas esteriles x 500 unidades , dimensiones 90 x 15 mm",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 531037.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 15,
+      "descripcion": "Tubos falcon esteriles de 50 ml. Bolsa por 20 unidades",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 314070.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 16,
+      "descripcion": "Tubos falcon esteriles de 15 ml. Bolsa por 20 unidades",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 83448.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 17,
+      "descripcion": "microtubos DNA LoBind , n.° 0030108051 de 1.5 ml esteriles para la recuperación del ácido nucleico , reducen significativamente la unión de la muestra a la superficie para garantizar la máxima recuperación de las moléculas de ADN y ARN. Empaque x 50 tubos",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 834487.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 18,
+      "descripcion": "Puntas esteriles con filtro para micropipetas de 10 a 100 microlitros x 100 puntas",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 100138.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 19,
+      "descripcion": "Puntas esteriles con filtro para micropipetas de 0,5 a 10 microlitros x 100 puntas",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 98621.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 20,
+      "descripcion": "Puntas esteriles con filtro para micropipetas de 100 microlitros hasta 1000 microlitros x 100 puntas",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 83448.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 21,
+      "descripcion": "Microtubos de 1.5 ml esteriles para criopreservación de microorganismos x 100 tubos",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 74345.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 22,
+      "descripcion": "Levadura activa seca para cervecería x 500g (Referencia W-34/70)",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 910350,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 23,
+      "descripcion": "Bata blanca en tela antifluido de Laboratorio con Manga Larga, cierre de cremallera, Talla S, Color Blanco para los aprendices",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 37931.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 24,
+      "descripcion": "Bata blanca en tela antifluido de Laboratorio con Manga Larga, cierre de cremallera, Talla M Blanco para los aprendeices",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 37931.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 25,
+      "descripcion": "Bata blanca en tela antifluido de Laboratorio con Manga Larga, cierre de cremallera, Talla L Blanco para los aprendices",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 37931.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 26,
+      "descripcion": "Gorros desechables de tela no tejida de polipropileno, con una suave diadema elástica simple o doble. fácil de abrir y se ajusta perfectamente en la cabeza paquete x 50",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 18207,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 27,
+      "descripcion": "Gasa esteril paquete x 24 unidades",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 13655.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 28,
+      "descripcion": "Caja de curas impermeables x 30 unidades",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 27310.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 29,
+      "descripcion": "Lupas un amplio campo de visión de aumento con lentes de las siguientes dimensiones 30X-25mm, 60X-12mm y 90X -8mm",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 83448.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 34,
+      "descripcion": "Red para captura de insectos de malla fina, diametro del aro 40cm, longitud del mango 120 cm, profundidad de la red 80cm.",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 182070,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 35,
+      "descripcion": "CARTUCHO DE CARBÓN PARA ESTACION DE TRATAMIENTO DE AGUAS FESTO:\n#Pieza: 155531-43\nModelo: EP-10\nDimensiones máximas: 2.89\" x 9.75\" (73 mm x 248 mm)\nValor (nominal): 5 micrones\nΔP INICIAL (PSI) POR CAUDAL (GPM)\n1.7 psi @ 1.0 gpm (0.12 bar @ 3.8 Lpm)\nReducción de Sabor y olor a cloro por caudal:\n>6,000 galONES @ 1.0 gpm (>22,712 L @ 3.8 Lpm)\n\n",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 128966.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 36,
+      "descripcion": "CARTUCHO DE POLIPROPILENO PARA LA ESTACIÓN DE TRATAMIENTO DE AGUAS DE FESTO: \n#Pieza: 155014-43\nModelo: P5\nDimensiones máximas: 2,38 po x 9,88 po (60,5 mm x 251 mm)\nValor (nominal): 5 micrones\nΔP INICIAL (PSI) POR CAUDAL (GPM)\n0,2 psi @ 5 gpm (<0,01 bar @ 18,9 Lpm)",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 98621.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 37,
+      "descripcion": "Manguera pvc tubing 3/8\" (9.5mm) ID x 1/2\" (12.7mm) maxima temperatura 150 F o 65 °C x metro",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 5310.375,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 38,
+      "descripcion": "Cajas de Ward entomológicas: Uso: Exhibición y conservación de insectos montados\nDimensiones externas: 203 × 305 × 51 mm (8″ × 12″ × 2″)\nDimensiones internas útiles: aprox. 200 × 300 × 30 mm\nEstructura: Cartón rígido reforzado (1.5 mm) recubierto con papel archivístico\nTapa: Ventana superior en acrílico transparente (algunos modelos en vidrio)\nBase interna: Espuma entomológica tipo Plastazote de 10 mm de espesor\nSistema: Diseño telescópico con ajuste firme entre base y tapa\nCapacidad aproximada: 30–100 insectos pequeños o medianos\nColor habitual: Negro o blanco\nUso recomendado: Exhibición académica, conservación educativa y colecciones de tamaño reducido",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 100138.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 39,
+      "descripcion": "Navaja multiusos Hoja grande / Hoja pequeña / Sacacorchos / Mini-destornillador de 1.5 mm / Destornillador 2.5 mm / Punzón, escariador y aguja de coser / Tijeras / Sierra para madera / Destornillador Phillips 1/2 / Gancho multiuso / Lupa / Formón y raspador 4 mm / Anilla / Alfiler / Pinzas / Palillo de dientes / Bolígrafo de presión / Quita escamas / Destapador / Lima de uñas / Alicate multiuso de punta fina / Abrelatas / Destornillador 3 mm / Destornillador 6 mm / Sierra para metal / Lima metálica / Limpiauñas / Prensa terminales / Pela cables / Corta alambres / Quita anzuelos / Regla (cm) / Regla (pulgadas) Altura: 33 mm\nLongitud: 91 mm\nAncho: 26 mm\nPeso: 185 g",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 864832.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 40,
+      "descripcion": "Cámara letal de insectos en vidrio\n\nMaterial: Vidrio con recubrimiento interno de yeso\nCapacidad disponible: 500 mL\nSustancia utilizada: No incluida\nCaracterísticas: Robusta, reutilizable, ideal para laboratorio y colecciones científicas\nUsos: Conservación y sacrificio de especímenes entomológicos en contextos de investigación o enseñanza",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 84966,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 41,
+      "descripcion": "Cámara letal para insectos en plástico\n\nMaterial: Plástico resistente con depósito interior de vinilo\nCapacidades disponibles: 800 mL\nSustancia utilizada: No incluida\nCaracterísticas: Ligera, resistente, ideal para trabajo de campo\nUsos: Recomendado para sacrificio y preservación de insectos de alas membranosas (avispas, abejas, libélulas, moscas), tegminas (mantis, saltamontes, insectos palo) y escamosas (mariposas)",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 71310.75,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 42,
+      "descripcion": "Trampas pitfall \nTipo de Dispositivo-Captura pasiva de invertebrados terrestres.\nMaterial Típico-Plástico (PVC o polietileno).\nDimensiones Recipiente-Variables (e.g., 500 ml a 1 litro de capacidad; 7-9 cm de diámetro aprox.).\nInstalación-Enterrada a ras del suelo.\nComponentes Adicionales-Techo protector contra lluvia y escombros (común en modelos comerciales).\nPrincipio de Funcionamiento-Los organismos caen accidentalmente y quedan atrapados debido a la tensión superficial del líquido.\nUso Principal Muestreo ecológico y monitoreo de plagas.",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 159311.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 43,
+      "descripcion": "GAVETA TIPO CORNELL Existen ligeras variaciones según el fabricante, pero las medidas industriales aceptadas para que encajen en armarios entomológicos son:\nDimensiones Externas: 19 x 16 ½ x 3 pulgadas (48.3 x 41.9 x 7.6 cm).\nDimensiones Internas: 17 ¾ x 15 ¼ x 2 ½ pulgadas (45.1 x 38.7 x 6.4 cm).\nCapacidad de Almacenamiento: Diseñada para alojar exactamente un set de cajas de guarda (ej. 16 bandejas de 1/16 o combinaciones de 1/4, 1/8). \nEspecificaciones de Construcción\nMaterial de la Estructura: Madera sólida de alta calidad, comúnmente Tilo (Basswood), Álamo (Poplar), Cedro o Flor Morado. Estas maderas se eligen porque no supuran resinas que puedan dañar los ejemplares.\nTapa: Vidrio de alta transparencia (o acetato en versiones escolares) integrado con un cierre hermético mediante un sistema de espigo y canal (unión macho-hembra) para evitar la entrada de plagas.\nFondo: Tradicionalmente es de madera dura lisa para usar con cajas de guarda, aunque muchas versiones modernas incluyen una lámina de espuma de polietileno (Yumbolón) de 8 a 10 mm para clavado directo.\nHerrajes: Incluye un tirador metálico (frecuentemente de latón) y uno o dos portaetiquetas frontales para la identificación del contenido",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 394485,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 44,
+      "descripcion": "Frascos de vidrio de tapa azul de polipropileno, resistentes a autoclavado, de alta resistencia química, a la corrosión y a los cambios de temperatura x100 ml",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 45517.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 45,
+      "descripcion": "Frascos de vidrio de tapa azul de polipropileno, resistentes a autoclavado, de alta resistencia química, a la corrosión y a los cambios de temperatura x250 ml",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 50069.25,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 46,
+      "descripcion": "Frascos de vidrio de tapa azul de polipropileno, resistentes a autoclavado, de alta resistencia química, a la corrosión y a los cambios de temperatura x500 ml",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 57655.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 47,
+      "descripcion": "Correa de repuesto para el generador Van de Graaff de Pasco (SE-8691)",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 348967.5,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    },
+    {
+      "numero_item": 48,
+      "descripcion": "Bolas de Naftalina\nIdentificación Química: Naftaleno puro (C10H8), Número CAS 91-20-3.\nDescripción Técnica: Insecticida y repelente sólido que actúa por sublimación (emisión de vapores tóxicos para larvas y polillas). Es un hidrocarburo aromático policíclico derivado del carbón o petróleo.\nPresentación: Esferas sólidas blancas de textura cerosa. Se comercializa en bolsas selladas de 1kg para evitar la evaporación prematura.",
+      "unidad": "UNIDAD",
+      "cantidad": 1,
+      "valor_total": 24276,
+      "source_headers": {
+        "descripcion": "DESCRIPCION DETALLADA FICHA TÉCNICA",
+        "cantidad": "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+        "unidad": "UNIDAD DE MEDIDA",
+        "valor_total": "PREC. TOTAL CON IVA",
+        "numero_item": "ITEM"
+      },
+      "classification": "usable_full"
+    }
+  ]
+}

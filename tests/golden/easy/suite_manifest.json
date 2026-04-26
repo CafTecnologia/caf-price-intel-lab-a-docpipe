@@ -1,0 +1,74 @@
+{
+  "suite_id": "easy_files_suite_v1",
+  "expected_entities_file": "expected_entities.json",
+  "cases": [
+    {
+      "file_name": "Lista facil nivel 1.xlsx",
+      "expected": {
+        "entities_extracted": 44,
+        "acceptance_status": "accepted",
+        "processed_sheets": [
+          "Hoja1"
+        ],
+        "required_headers": [
+          "DESCRIPCION DETALLADA FICHA TÉCNICA",
+          "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+          "UNIDAD DE MEDIDA",
+          "PREC. TOTAL CON IVA",
+          "ITEM"
+        ]
+      }
+    },
+    {
+      "file_name": "Lista facil nivel 2.xlsx",
+      "expected": {
+        "entities_extracted": 44,
+        "acceptance_status": "accepted",
+        "processed_sheets": [
+          "Hoja1"
+        ],
+        "required_headers": [
+          "DESCRIPCION DETALLADA FICHA TÉCNICA",
+          "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+          "UNIDAD DE MEDIDA",
+          "PREC. TOTAL CON IVA",
+          "ITEM"
+        ]
+      }
+    },
+    {
+      "file_name": "Lista facil nivel 3.xlsx",
+      "expected": {
+        "entities_extracted": 44,
+        "acceptance_status": "accepted",
+        "processed_sheets": [
+          "Hoja1"
+        ],
+        "required_headers": [
+          "DESCRIPCION DETALLADA FICHA TÉCNICA",
+          "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+          "UNIDAD DE MEDIDA",
+          "PREC. TOTAL CON IVA",
+          "ITEM"
+        ]
+      }
+    },
+    {
+      "file_name": "Lista facil nivel 4.xlsx",
+      "expected": {
+        "entities_extracted": 44,
+        "acceptance_status": "accepted",
+        "processed_sheets": [
+          "Hoja2"
+        ],
+        "required_headers": [
+          "DESCRIPCION DETALLADA FICHA TÉCNICA",
+          "CANTIDADES REALES PARA INICIAR EL PROCESO DESPUES DEL ESTUDIO DE MERCADO",
+          "UNIDAD DE MEDIDA",
+          "PREC. TOTAL CON IVA",
+          "ITEM"
+        ]
+      }
+    }
+  ]
+}

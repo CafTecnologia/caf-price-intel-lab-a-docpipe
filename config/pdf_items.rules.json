@@ -1,0 +1,217 @@
+{
+  "version": "1.0",
+  "sheet_selection": {
+    "exclude_patterns": [],
+    "min_non_empty_rows": 1
+  },
+  "ai_assist": {
+    "enabled": false,
+    "enable_header_resolution": false,
+    "enable_auto_reliability_assist": false,
+    "minimum_confidence_for_manual_review": 0.7,
+    "auto_reliability_warning_codes": [
+      "missing_required_fields",
+      "missing_economic_fields",
+      "low_header_confidence",
+      "ambiguous_candidates"
+    ]
+  },
+  "entities": [
+    {
+      "entity_type": "item",
+      "header_min_matches": 2,
+      "max_blank_rows": 1,
+      "dedupe_key": ["descripcion", "cantidad", "unidad"],
+      "row_filters": {
+        "skip_if_any_field_contains": [
+          "total",
+          "subtotal",
+          "gran total",
+          "presupuesto total",
+          "valor total del proceso"
+        ]
+      },
+      "fields": {
+        "descripcion": {
+          "aliases": [
+            "descripcion",
+            "descripcion del bien y/o servicio",
+            "descripcion del bien",
+            "descripcion del servicio",
+            "actividades del proyecto",
+            "actividad del proyecto",
+            "actividades detalladas del proyecto",
+            "actividad detallada del proyecto",
+            "detalle",
+            "objeto",
+            "concepto",
+            "elementos",
+            "elementos electricos y accesorios",
+            "nombre comercial del producto",
+            "especificacion tecnica",
+            "ficha tecnica"
+          ],
+          "role": "description",
+          "required": true,
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"}
+          ],
+          "validators": [
+            {"name": "required"},
+            {"name": "non_empty"}
+          ]
+        },
+        "cantidad": {
+          "aliases": [
+            "cantidad",
+            "cant",
+            "cantidad requerida",
+            "cuadro de cantidades"
+          ],
+          "role": "quantity",
+          "rules": [
+            {"name": "trim"},
+            {"name": "parse_number"}
+          ],
+          "validators": [
+            {"name": "numeric"}
+          ]
+        },
+        "unidad": {
+          "aliases": [
+            "unidad",
+            "unidad de medida",
+            "u.m",
+            "um"
+          ],
+          "role": "auxiliary",
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"}
+          ]
+        },
+        "precio_unitario": {
+          "aliases": [
+            "precio unitario",
+            "valor unitario",
+            "vr unitario",
+            "precio sin iva",
+            "valor unitario sin iva"
+          ],
+          "role": "economic",
+          "rules": [
+            {"name": "trim"},
+            {"name": "parse_number"}
+          ],
+          "validators": [
+            {"name": "numeric"}
+          ]
+        },
+        "valor_total": {
+          "aliases": [
+            "valor total",
+            "precio total",
+            "importe total",
+            "valor total con iva",
+            "precio total con iva"
+          ],
+          "role": "economic",
+          "rules": [
+            {"name": "trim"},
+            {"name": "parse_number"}
+          ],
+          "validators": [
+            {"name": "numeric"}
+          ]
+        },
+        "precio_referencia": {
+          "aliases": [
+            "precio de referencia",
+            "valor de referencia",
+            "precio techo",
+            "presupuesto oficial",
+            "valor estimado",
+            "valor mercado",
+            "valor promedio",
+            "valor promedio cotizado",
+            "valor promedio mercado"
+          ],
+          "role": "economic",
+          "rules": [
+            {"name": "trim"},
+            {"name": "parse_number"}
+          ],
+          "validators": [
+            {"name": "numeric"}
+          ]
+        },
+        "numero_item": {
+          "aliases": [
+            "item",
+            "ítem",
+            "numero",
+            "nro item",
+            "no item"
+          ],
+          "role": "identifier",
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"}
+          ]
+        },
+        "numero_lote": {
+          "aliases": [
+            "lote",
+            "grupo",
+            "capitulo",
+            "capítulo"
+          ],
+          "role": "identifier",
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"}
+          ]
+        },
+        "ficha_tecnica": {
+          "aliases": [
+            "especificaciones tecnicas",
+            "especificaciones técnicas",
+            "ficha tecnica",
+            "ficha técnica"
+          ],
+          "role": "auxiliary",
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"}
+          ]
+        },
+        "iva_mode": {
+          "aliases": [
+            "iva incluido",
+            "incluye iva",
+            "sin iva"
+          ],
+          "role": "auxiliary",
+          "rules": [
+            {"name": "trim"},
+            {"name": "collapse_whitespace"},
+            {"name": "lowercase"}
+          ]
+        },
+        "moneda": {
+          "aliases": [
+            "moneda",
+            "cop"
+          ],
+          "role": "auxiliary",
+          "default": "COP",
+          "rules": [
+            {"name": "trim"},
+            {"name": "uppercase"}
+          ]
+        }
+      }
+    }
+  ]
+}
