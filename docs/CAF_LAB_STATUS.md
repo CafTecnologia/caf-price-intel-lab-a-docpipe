@@ -1,10 +1,11 @@
 # CAF Price Intelligence Lab
 
-Este repositorio es un laboratorio del producto unico **CAF Price Intelligence**.
+Laboratorio **A** del producto unico **CAF Price Intelligence**.
 
 ## Identidad
 
-- Nombre actual: `caf-price-intel-lab-docpipe`
+- Letra: **A**
+- Nombre actual: `caf-price-intel-lab-a-docpipe`
 - Proyecto original: `document-pipeline-core`
 - Rol: Prototipo con mejores resultados practicos hasta ahora; candidato fuerte para motor base.
 - Madurez: Media
